@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "AI Assistant",
+    "slug": "ai-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        },
+        "NSLocalNetworkUsageDescription": "Connects to the AI Assistant server on your Wi-Fi."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1b1d22",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      }
+    }
+  }
+}

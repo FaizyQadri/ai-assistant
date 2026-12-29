@@ -1,0 +1,7 @@
+node_modules
+dist
+data
+.env
+.expo
+.DS_Store
+*.log
